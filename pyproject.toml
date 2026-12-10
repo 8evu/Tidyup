@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidyup"
+version = "0.1.0"
+description = "Zero-dependency CLI that organizes messy folders by file type or date, with dry-run and one-command undo."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["files", "organizer", "cleanup", "downloads", "cli", "undo"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+tidyup = "tidyup.cli:main"
+
+[tool.setuptools]
+packages = ["tidyup"]
